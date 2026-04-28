@@ -1,0 +1,17 @@
+# Lint reports — regenerated on every lint run
+reports/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editor swap files
+*.swp
+*.swo
+*~
+
+# Obsidian per-user state (keep the rest of .obsidian/ for shared config)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.trash/
